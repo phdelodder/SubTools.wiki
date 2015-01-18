@@ -52,6 +52,9 @@ These keywords are only used when they are found in the **tags** of the **Releas
 | hdtv    | 3 |
 | bluray  | 3 |
 | x264    | 2 |
+| web-dl  | 3 |
+| bdrip   | 3 |
+| 480p    | 2 |
 
 #### Custom keywords
 These keywords are added by the user.
