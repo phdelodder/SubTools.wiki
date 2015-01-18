@@ -17,6 +17,18 @@ This gets parsed to a **TVRelease** object that extends the abstract **Release**
 |              | x264     |
 | releasegroup | acme     | **Release**
 
+A **MovieRelease** object will be available if it matched the criteria.
+
+| property     | value    | implementing interface |
+| ------------ | -------- | --------- |
+| title        | movietitle | **MovieRelease**
+| year         | 01       | **MovieRelease**
+| tags         |          | **Release**
+|              | 720p     | 
+|              | HDTV     |
+|              | x264     |
+| releasegroup | acme     | **Release**
+
 SubtitleProviders find these subtitles:
 
 | id    | Subtitles |
